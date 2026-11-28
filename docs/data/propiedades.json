@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-11-27T21:47:15Z",
-  "total": 75,
+  "ultima_actualizacion": "2026-11-28T20:42:51Z",
+  "total": 74,
   "propiedades": [
     {
       "fuente_origen": "BBVA",
@@ -88,21 +88,6 @@
       "medidas_m2": null,
       "url_detalle": "https://propiedadesenremate.pe/propiedad/se-vende-terreno-industrial-en-distrito-26-de-octubre-piura-ic-475-2abc-01333/",
       "estado_inmueble": "Desocupado",
-      "partida_registral": "No especificado",
-      "fecha_remate": null,
-      "es_oportunidad": false
-    },
-    {
-      "fuente_origen": "BBVA",
-      "titulo": "VENDO Casa en Jiron Kotosh cuadra 15 Urb. Mangomarca IC-1265 – 1 01331",
-      "precio_original": "S/928,000",
-      "moneda": "PEN",
-      "precio_usd": 247466.67,
-      "distrito": "San Juan de Lurigancho",
-      "direccion": "Curayacu, Mangomarca, San Juan de Lurigancho, Lima, Lima Metropolitana, Lima, 15427, Perú",
-      "medidas_m2": null,
-      "url_detalle": "https://propiedadesenremate.pe/propiedad/ic-1265-1/",
-      "estado_inmueble": "No especificado",
       "partida_registral": "No especificado",
       "fecha_remate": null,
       "es_oportunidad": false
